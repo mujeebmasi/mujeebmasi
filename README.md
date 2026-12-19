@@ -22,7 +22,7 @@ I build real-time voice AI: live phone interpreters, speech-to-speech translatio
 * Focused on Indian languages, including Hindi and Telugu, with live calls across 10 Indian languages
 * Fullstack AI Developer at [WiseIn](https://wisein.in/) (Oct 2026 - Present)
 * Previously Contract AI Computer Science Engineer at [Drytis](https://drytis.com/) (Aug 2026 - Oct 2026)
-* B.Tech student (AI & ML) at Vardhaman College of Engineering, graduating Apr 2027
+* B.Tech student (AI & ML) at Vardhaman College of Engineering, graduating April 2027
 * Also build RAG systems and LangGraph workflows, and full-stack apps with Next.js, NestJS, FastAPI and PostgreSQL
 * Based in Hyderabad, India
 
